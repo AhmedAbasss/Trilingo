@@ -1,0 +1,250 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-app);
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  --font-heading: var(--font-app);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-brand: var(--brand);
+  --color-brand-accent: var(--brand-accent);
+  --color-highlight: var(--highlight);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Design tokens. Rebrand the template by editing `--brand` and `--brand-accent`. */
+:root {
+  --brand: oklch(0.466 0.212 277.5);
+  --brand-accent: oklch(0.682 0.188 303);
+
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.197 0.015 285);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--foreground);
+  --primary: var(--brand);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.97 0.008 285);
+  --secondary-foreground: oklch(0.3 0.04 280);
+  --muted: oklch(0.975 0.006 285);
+  --muted-foreground: oklch(0.52 0.025 280);
+  --accent: oklch(0.95 0.025 285);
+  --accent-foreground: oklch(0.35 0.15 278);
+  --destructive: oklch(0.55 0.2 22);
+  --success: oklch(0.52 0.13 150);
+  --warning: oklch(0.55 0.12 70);
+  --border: oklch(0.92 0.01 285);
+  --input: oklch(0.9 0.012 285);
+  --ring: var(--brand-accent);
+  --sidebar: oklch(0.985 0.004 285);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --radius: 0.625rem;
+
+  --font-app: var(--font-cairo), Tahoma, sans-serif;
+}
+
+/* One font per language: Cairo (ar), Inter (en), Noto Sans Arabic (ku). */
+:root:lang(en) {
+  --font-app: var(--font-inter), var(--font-cairo), system-ui, sans-serif;
+}
+
+:root:lang(ku) {
+  --font-app: var(--font-kurdish), Tahoma, sans-serif;
+}
+
+.dark {
+  --background: oklch(0.262 0.017 273);
+  --foreground: oklch(0.96 0.005 285);
+  --card: oklch(0.3 0.02 275);
+  --popover: oklch(0.3 0.02 275);
+  --primary: oklch(0.72 0.15 285);
+  --primary-foreground: oklch(0.18 0.04 280);
+  --secondary: oklch(0.34 0.025 275);
+  --secondary-foreground: oklch(0.96 0.005 285);
+  --muted: oklch(0.33 0.022 275);
+  --muted-foreground: oklch(0.76 0.02 280);
+  --accent: oklch(0.37 0.05 282);
+  --accent-foreground: oklch(0.96 0.005 285);
+  --destructive: oklch(0.74 0.16 22);
+  --success: oklch(0.76 0.15 150);
+  --warning: oklch(0.82 0.13 75);
+  --border: oklch(1 0 0 / 11%);
+  --input: oklch(1 0 0 / 16%);
+  --sidebar: oklch(0.235 0.017 273);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/*
+ * Color palettes and corner radius, chosen on the "Design tokens" page and set
+ * as data-* attributes on <html>. "indigo" and "plum" are the base values.
+ */
+:root {
+  --page: #f5f3ff;
+  --accent-tint: #f3f2fe;
+  --highlight: var(--brand);
+}
+:root[data-light="emerald"] {
+  --brand: #047857;
+  --brand-accent: #14b8a6;
+  --page: #f0fdf6;
+  --accent-tint: #dcfce7;
+}
+:root[data-light="sunset"] {
+  --brand: #c2410c;
+  --brand-accent: #f59e0b;
+  --page: #fff7f1;
+  --accent-tint: #ffedd5;
+}
+
+/* Dark palettes. `:root.dark` outranks the light blocks above. */
+:root.dark {
+  --brand: #5b54e0;
+  --brand-accent: #8b6ad6;
+  --page: #241d2f;
+  --surface: #0e1726;
+  --surface-muted: #1a2941;
+  --line: #1f2b45;
+  --highlight: #b4aefc;
+}
+:root.dark[data-dark="midnight"] {
+  --brand: #2563eb;
+  --brand-accent: #38bdf8;
+  --page: #060818;
+  --surface: #0e1726;
+  --surface-muted: #1b2e4b;
+  --line: #1e2c48;
+  --highlight: #93c5fd;
+}
+:root.dark[data-dark="graphite"] {
+  --brand: #0f766e;
+  --brand-accent: #2dd4bf;
+  --page: #18181b;
+  --surface: #27272a;
+  --surface-muted: #3f3f46;
+  --line: #3f3f46;
+  --highlight: #5eead4;
+}
+
+/* The marketing pages pick up the dark palette too. */
+:root.dark[data-dark] {
+  --background: var(--page);
+  --card: var(--surface);
+  --popover: var(--surface);
+  --muted: var(--surface-muted);
+  --border: var(--line);
+  --sidebar: var(--surface);
+}
+
+:root[data-radius="small"] {
+  --radius: 0.3rem;
+}
+:root[data-radius="large"] {
+  --radius: 1.1rem;
+}
+/* "none" squares off everything, pills and avatars included. */
+:root[data-radius="none"] *,
+:root[data-radius="none"] *::before,
+:root[data-radius="none"] *::after {
+  border-radius: 0 !important;
+}
+
+/*
+ * Dashboard and auth screens use their own surfaces (`data-dashboard`). The
+ * variables sit on :root so portals (menus, dialogs, drawers) inherit them.
+ */
+:root:has([data-dashboard]) {
+  --background: var(--page);
+  --foreground: #1f2937;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --primary: var(--brand);
+  --primary-foreground: #ffffff;
+  --ring: var(--brand);
+  --muted: #f3f4f6;
+  --muted-foreground: #6b7280;
+  --accent: var(--accent-tint);
+  --accent-foreground: var(--brand);
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --sidebar: #ffffff;
+}
+
+:root:lang(en):has([data-dashboard]) {
+  --font-app: var(--font-cairo), system-ui, sans-serif;
+}
+
+:root.dark:has([data-dashboard]) {
+  --foreground: #e5e7eb;
+  --card: var(--surface);
+  --popover: var(--surface);
+  --muted: var(--surface-muted);
+  --muted-foreground: #9ca3af;
+  --accent: color-mix(in srgb, var(--brand) 28%, var(--surface));
+  --accent-foreground: var(--highlight);
+  --border: var(--line);
+  --input: var(--line);
+  --sidebar: var(--surface);
+}
+
+/* The brand colour is too dim for small text on dark surfaces. */
+:root.dark:has([data-dashboard]) .text-primary {
+  color: var(--highlight);
+}
+
+:root:has([data-dashboard]) :is([data-slot="input"], [data-slot="textarea"]) {
+  @apply rounded-xl bg-card px-4 text-sm font-semibold;
+}
+
+:root:has([data-dashboard]) [data-slot="input"] {
+  @apply h-11;
+}
