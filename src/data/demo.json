@@ -1,0 +1,588 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": {
+        "en": "Sara Ahmed",
+        "ar": "سارة أحمد",
+        "ku": "سارا ئەحمەد"
+      },
+      "email": "sara@example.com",
+      "role": "admin",
+      "status": "active",
+      "joined": "2025-01-14"
+    },
+    {
+      "id": 2,
+      "name": {
+        "en": "Omar Hassan",
+        "ar": "عمر حسن",
+        "ku": "عومەر حەسەن"
+      },
+      "email": "omar@example.com",
+      "role": "editor",
+      "status": "active",
+      "joined": "2025-03-02"
+    },
+    {
+      "id": 3,
+      "name": {
+        "en": "Dilan Karim",
+        "ar": "ديلان كريم",
+        "ku": "دیلان کەریم"
+      },
+      "email": "dilan@example.com",
+      "role": "editor",
+      "status": "invited",
+      "joined": "2025-04-21"
+    },
+    {
+      "id": 4,
+      "name": {
+        "en": "Noor Ali",
+        "ar": "نور علي",
+        "ku": "نوور عەلی"
+      },
+      "email": "noor@example.com",
+      "role": "viewer",
+      "status": "active",
+      "joined": "2025-06-08"
+    },
+    {
+      "id": 5,
+      "name": {
+        "en": "Rebin Aziz",
+        "ar": "ريبين عزيز",
+        "ku": "ڕێبین عەزیز"
+      },
+      "email": "rebin@example.com",
+      "role": "viewer",
+      "status": "inactive",
+      "joined": "2025-08-30"
+    },
+    {
+      "id": 6,
+      "name": {
+        "en": "Zainab Kadhim",
+        "ar": "زينب كاظم",
+        "ku": "زەینەب کازم"
+      },
+      "email": "zainab@example.com",
+      "role": "editor",
+      "status": "active",
+      "joined": "2025-10-17"
+    },
+    {
+      "id": 7,
+      "name": {
+        "en": "Hassan Jawad",
+        "ar": "حسن جواد",
+        "ku": "حەسەن جەواد"
+      },
+      "email": "hassan@example.com",
+      "role": "viewer",
+      "status": "active",
+      "joined": "2025-11-05"
+    },
+    {
+      "id": 8,
+      "name": {
+        "en": "Lana Omer",
+        "ar": "لانا عمر",
+        "ku": "لانە عومەر"
+      },
+      "email": "lana@example.com",
+      "role": "editor",
+      "status": "active",
+      "joined": "2025-12-12"
+    },
+    {
+      "id": 9,
+      "name": {
+        "en": "Mustafa Salim",
+        "ar": "مصطفى سالم",
+        "ku": "مستەفا سالم"
+      },
+      "email": "mustafa@example.com",
+      "role": "viewer",
+      "status": "invited",
+      "joined": "2026-01-20"
+    },
+    {
+      "id": 10,
+      "name": {
+        "en": "Aya Majid",
+        "ar": "آية ماجد",
+        "ku": "ئایە ماجد"
+      },
+      "email": "aya@example.com",
+      "role": "viewer",
+      "status": "active",
+      "joined": "2026-02-09"
+    },
+    {
+      "id": 11,
+      "name": {
+        "en": "Karwan Ali",
+        "ar": "كاروان علي",
+        "ku": "کاروان عەلی"
+      },
+      "email": "karwan@example.com",
+      "role": "admin",
+      "status": "active",
+      "joined": "2026-03-15"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "sku": "SKU-1001",
+      "name": {
+        "en": "Laptop 14-inch",
+        "ar": "حاسوب محمول 14 إنج",
+        "ku": "لاپتۆپی 14 ئینج"
+      },
+      "category": {
+        "en": "Laptops",
+        "ar": "حواسيب محمولة",
+        "ku": "لاپتۆپ"
+      },
+      "brand": "Nova",
+      "stock": 12,
+      "price": 950000,
+      "active": true
+    },
+    {
+      "id": 2,
+      "sku": "SKU-1002",
+      "name": {
+        "en": "Laptop 16-inch",
+        "ar": "حاسوب محمول 16 إنج",
+        "ku": "لاپتۆپی 16 ئینج"
+      },
+      "category": {
+        "en": "Laptops",
+        "ar": "حواسيب محمولة",
+        "ku": "لاپتۆپ"
+      },
+      "brand": "Nova",
+      "stock": 4,
+      "price": 1450000,
+      "active": true
+    },
+    {
+      "id": 3,
+      "sku": "SKU-1003",
+      "name": {
+        "en": "Smartphone 128GB",
+        "ar": "هاتف ذكي 128GB",
+        "ku": "مۆبایلی 128GB"
+      },
+      "category": {
+        "en": "Phones",
+        "ar": "هواتف",
+        "ku": "مۆبایل"
+      },
+      "brand": "Orbit",
+      "stock": 31,
+      "price": 420000,
+      "active": true
+    },
+    {
+      "id": 4,
+      "sku": "SKU-1004",
+      "name": {
+        "en": "Smartphone 256GB",
+        "ar": "هاتف ذكي 256GB",
+        "ku": "مۆبایلی 256GB"
+      },
+      "category": {
+        "en": "Phones",
+        "ar": "هواتف",
+        "ku": "مۆبایل"
+      },
+      "brand": "Orbit",
+      "stock": 0,
+      "price": 560000,
+      "active": false
+    },
+    {
+      "id": 5,
+      "sku": "SKU-1005",
+      "name": {
+        "en": "Wireless mouse",
+        "ar": "فأرة لاسلكية",
+        "ku": "ماوسی بێ وایەر"
+      },
+      "category": {
+        "en": "Accessories",
+        "ar": "إكسسوارات",
+        "ku": "پێداویستی"
+      },
+      "brand": "Atlas",
+      "stock": 84,
+      "price": 18000,
+      "active": true
+    },
+    {
+      "id": 6,
+      "sku": "SKU-1006",
+      "name": {
+        "en": "Mechanical keyboard",
+        "ar": "لوحة مفاتيح ميكانيكية",
+        "ku": "تەختەکلیلی میکانیکی"
+      },
+      "category": {
+        "en": "Accessories",
+        "ar": "إكسسوارات",
+        "ku": "پێداویستی"
+      },
+      "brand": "Atlas",
+      "stock": 7,
+      "price": 65000,
+      "active": true
+    },
+    {
+      "id": 7,
+      "sku": "SKU-1007",
+      "name": {
+        "en": "USB-C hub",
+        "ar": "موزع USB-C",
+        "ku": "هەبی USB-C"
+      },
+      "category": {
+        "en": "Accessories",
+        "ar": "إكسسوارات",
+        "ku": "پێداویستی"
+      },
+      "brand": "Atlas",
+      "stock": 22,
+      "price": 32000,
+      "active": true
+    },
+    {
+      "id": 8,
+      "sku": "SKU-1008",
+      "name": {
+        "en": "Headphones",
+        "ar": "سماعات رأس",
+        "ku": "گوێبیست"
+      },
+      "category": {
+        "en": "Accessories",
+        "ar": "إكسسوارات",
+        "ku": "پێداویستی"
+      },
+      "brand": "Orbit",
+      "stock": 15,
+      "price": 74000,
+      "active": true
+    },
+    {
+      "id": 9,
+      "sku": "SKU-1009",
+      "name": {
+        "en": "Gaming laptop",
+        "ar": "حاسوب ألعاب",
+        "ku": "لاپتۆپی یاری"
+      },
+      "category": {
+        "en": "Laptops",
+        "ar": "حواسيب محمولة",
+        "ku": "لاپتۆپ"
+      },
+      "brand": "Vertex",
+      "stock": 3,
+      "price": 2100000,
+      "active": true
+    },
+    {
+      "id": 10,
+      "sku": "SKU-1010",
+      "name": {
+        "en": "Fast charger",
+        "ar": "شاحن سريع",
+        "ku": "بارگاویکەری خێرا"
+      },
+      "category": {
+        "en": "Accessories",
+        "ar": "إكسسوارات",
+        "ku": "پێداویستی"
+      },
+      "brand": "Orbit",
+      "stock": 140,
+      "price": 15000,
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "number": "ORD-5090",
+      "customer": {
+        "en": "Sara Ahmed",
+        "ar": "سارة أحمد",
+        "ku": "سارا ئەحمەد"
+      },
+      "total": 950000,
+      "paid": true,
+      "date": "2026-11-28"
+    },
+    {
+      "id": 2,
+      "number": "ORD-5089",
+      "customer": {
+        "en": "Omar Hassan",
+        "ar": "عمر حسن",
+        "ku": "عومەر حەسەن"
+      },
+      "total": 438000,
+      "paid": false,
+      "date": "2026-11-27"
+    },
+    {
+      "id": 3,
+      "number": "ORD-5088",
+      "customer": {
+        "en": "Noor Ali",
+        "ar": "نور علي",
+        "ku": "نوور عەلی"
+      },
+      "total": 83000,
+      "paid": true,
+      "date": "2026-11-26"
+    },
+    {
+      "id": 4,
+      "number": "ORD-5087",
+      "customer": {
+        "en": "Zainab Kadhim",
+        "ar": "زينب كاظم",
+        "ku": "زەینەب کازم"
+      },
+      "total": 2100000,
+      "paid": false,
+      "date": "2026-11-24"
+    },
+    {
+      "id": 5,
+      "number": "ORD-5086",
+      "customer": {
+        "en": "Hassan Jawad",
+        "ar": "حسن جواد",
+        "ku": "حەسەن جەواد"
+      },
+      "total": 74000,
+      "paid": true,
+      "date": "2026-11-22"
+    },
+    {
+      "id": 6,
+      "number": "ORD-5085",
+      "customer": {
+        "en": "Lana Omer",
+        "ar": "لانا عمر",
+        "ku": "لانە عومەر"
+      },
+      "total": 485000,
+      "paid": true,
+      "date": "2026-11-19"
+    },
+    {
+      "id": 7,
+      "number": "ORD-5084",
+      "customer": {
+        "en": "Aya Majid",
+        "ar": "آية ماجد",
+        "ku": "ئایە ماجد"
+      },
+      "total": 32000,
+      "paid": false,
+      "date": "2026-11-17"
+    },
+    {
+      "id": 8,
+      "number": "ORD-5083",
+      "customer": {
+        "en": "Dilan Karim",
+        "ar": "ديلان كريم",
+        "ku": "دیلان کەریم"
+      },
+      "total": 1450000,
+      "paid": true,
+      "date": "2026-11-12"
+    },
+    {
+      "id": 9,
+      "number": "ORD-5082",
+      "customer": {
+        "en": "Mustafa Salim",
+        "ar": "مصطفى سالم",
+        "ku": "مستەفا سالم"
+      },
+      "total": 15000,
+      "paid": false,
+      "date": "2026-11-08"
+    },
+    {
+      "id": 10,
+      "number": "ORD-5081",
+      "customer": {
+        "en": "Karwan Ali",
+        "ar": "كاروان علي",
+        "ku": "کاروان عەلی"
+      },
+      "total": 560000,
+      "paid": true,
+      "date": "2026-11-03"
+    }
+  ],
+  "finance": {
+    "months": [
+      {
+        "month": "2025-12",
+        "sales": 18200000,
+        "purchases": 12100000,
+        "expenses": 1900000,
+        "invoices": 21,
+        "items": 64
+      },
+      {
+        "month": "2026-01",
+        "sales": 21500000,
+        "purchases": 14600000,
+        "expenses": 2100000,
+        "invoices": 26,
+        "items": 78
+      },
+      {
+        "month": "2026-02",
+        "sales": 19800000,
+        "purchases": 13900000,
+        "expenses": 1850000,
+        "invoices": 23,
+        "items": 70
+      },
+      {
+        "month": "2026-03",
+        "sales": 26400000,
+        "purchases": 17200000,
+        "expenses": 2300000,
+        "invoices": 31,
+        "items": 96
+      },
+      {
+        "month": "2026-04",
+        "sales": 28900000,
+        "purchases": 19800000,
+        "expenses": 2450000,
+        "invoices": 34,
+        "items": 101
+      },
+      {
+        "month": "2026-05",
+        "sales": 25100000,
+        "purchases": 16400000,
+        "expenses": 2200000,
+        "invoices": 29,
+        "items": 88
+      },
+      {
+        "month": "2026-06",
+        "sales": 31800000,
+        "purchases": 21500000,
+        "expenses": 2700000,
+        "invoices": 38,
+        "items": 119
+      },
+      {
+        "month": "2026-07",
+        "sales": 30200000,
+        "purchases": 20100000,
+        "expenses": 2650000,
+        "invoices": 35,
+        "items": 112
+      },
+      {
+        "month": "2026-08",
+        "sales": 36700000,
+        "purchases": 24800000,
+        "expenses": 2900000,
+        "invoices": 44,
+        "items": 137
+      },
+      {
+        "month": "2026-09",
+        "sales": 34100000,
+        "purchases": 22600000,
+        "expenses": 2800000,
+        "invoices": 41,
+        "items": 126
+      },
+      {
+        "month": "2026-10",
+        "sales": 42300000,
+        "purchases": 28400000,
+        "expenses": 3150000,
+        "invoices": 52,
+        "items": 158
+      },
+      {
+        "month": "2026-11",
+        "sales": 47800000,
+        "purchases": 31900000,
+        "expenses": 3400000,
+        "invoices": 58,
+        "items": 181
+      }
+    ],
+    "moneyIn": [
+      {
+        "key": "collected",
+        "amount": 353850000,
+        "count": 458
+      },
+      {
+        "key": "capital",
+        "amount": 40000000,
+        "count": 4
+      }
+    ],
+    "moneyOut": [
+      {
+        "key": "paidSuppliers",
+        "amount": 243300000,
+        "count": 188
+      },
+      {
+        "key": "paidExpenses",
+        "amount": 30400000,
+        "count": 264
+      },
+      {
+        "key": "withdrawals",
+        "amount": 45000000,
+        "count": 11
+      }
+    ],
+    "expectedProfit": 6400000,
+    "draftInvoices": 3,
+    "healthChecks": [
+      {
+        "key": "sales",
+        "expected": 362800000,
+        "actual": 362800000
+      },
+      {
+        "key": "invoices",
+        "expected": 432,
+        "actual": 432
+      },
+      {
+        "key": "stock",
+        "expected": 52400000,
+        "actual": 52150000
+      }
+    ]
+  }
+}
